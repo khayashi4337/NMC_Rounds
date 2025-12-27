@@ -1,0 +1,86 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>NiriMagicClasses</AssemblyName>
+    <RootNamespace>NiriMagicClasses</RootNamespace>
+
+    <!-- Paths -->
+    <GameFolder>C:\Program Files (x86)\Steam\steamapps\common\ROUNDS</GameFolder>
+    <GameManaged>$(GameFolder)\Rounds_Data\Managed</GameManaged>
+    <R2ModManProfile>C:\Users\fumiy\AppData\Roaming\r2modmanPlus-local\ROUNDS\profiles\Default</R2ModManProfile>
+    <BepInExFolder>$(R2ModManProfile)\BepInEx</BepInExFolder>
+    <PluginsFolder>$(BepInExFolder)\plugins</PluginsFolder>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- BepInEx Core -->
+    <Reference Include="BepInEx">
+      <HintPath>$(BepInExFolder)\core\BepInEx.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="0Harmony">
+      <HintPath>$(BepInExFolder)\core\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <!-- Game Assemblies -->
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameManaged)\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameManaged)\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameManaged)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(GameManaged)\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(GameManaged)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>$(GameManaged)\UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <!-- Modding Libraries -->
+    <Reference Include="UnboundLib">
+      <HintPath>$(PluginsFolder)\willis81808-UnboundLib\UnboundLib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="MMHOOK_Assembly-CSharp">
+      <HintPath>$(PluginsFolder)\willis81808-MMHook\MMHOOK_Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="CardChoiceSpawnUniqueCardPatch">
+      <HintPath>$(PluginsFolder)\Pykess-CardChoiceSpawnUniqueCardPatch\CardChoiceSpawnUniqueCardPatch.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+
+    <Reference Include="ModdingUtils">
+      <HintPath>$(PluginsFolder)\Pykess-ModdingUtils\ModdingUtils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Copy output to r2modman plugins folder for testing -->
+  <Target Name="CopyToPlugins" AfterTargets="Build">
+    <MakeDir Directories="$(PluginsFolder)\NiriMagicClasses" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(PluginsFolder)\NiriMagicClasses" />
+  </Target>
+</Project>

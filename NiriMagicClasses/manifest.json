@@ -1,0 +1,13 @@
+{
+  "name": "NiriMagicClasses",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Niri/NiriMagicClasses",
+  "description": "Magic-themed class system with Fire, Water, Wind, and Earth elements. Each class can evolve into two specialized subclasses.",
+  "dependencies": [
+    "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+    "willis81808-MMHook-1.0.0",
+    "willis81808-UnboundLib-3.2.14",
+    "Pykess-CardChoiceSpawnUniqueCardPatch-0.1.10",
+    "Pykess-ModdingUtils-0.4.8"
+  ]
+}

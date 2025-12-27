@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5iOJ4LPEBW4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fumiy\\prj\\ROUNDS_MOD\\NiriMagicClasses\\NiriMagicClasses.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fumiy\\.nuget\\packages\\netstandard.library.ref\\2.1.0\\netstandard.library.ref.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

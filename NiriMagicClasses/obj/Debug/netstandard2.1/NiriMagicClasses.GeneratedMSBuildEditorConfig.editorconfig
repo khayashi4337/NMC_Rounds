@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = NiriMagicClasses
+build_property.ProjectDir = f:\prj\NMC_Rounds\NiriMagicClasses\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

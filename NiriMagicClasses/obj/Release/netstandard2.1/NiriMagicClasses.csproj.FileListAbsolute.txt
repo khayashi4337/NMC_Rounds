@@ -1,0 +1,10 @@
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\bin\Release\netstandard2.1\NiriMagicClasses.deps.json
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\bin\Release\netstandard2.1\NiriMagicClasses.dll
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\bin\Release\netstandard2.1\NiriMagicClasses.pdb
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.csproj.AssemblyReference.cache
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.AssemblyInfoInputs.cache
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.AssemblyInfo.cs
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.csproj.CoreCompileInputs.cache
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.dll
+C:\Users\fumiy\prj\ROUNDS_MOD\NiriMagicClasses\obj\Release\netstandard2.1\NiriMagicClasses.pdb
